@@ -71,7 +71,7 @@
     <td align="center" valign="top" width="260">
       <h2>🏆</h2>
       <strong>Champion - Digital Technology, Computing &amp; IoT</strong><br />
-      WORTEC 2027 (National Round)<br />
+      WORTEC 2027<br />
       <sub>Malaysia Young Scientists Organisation (MYSO)</sub>
     </td>
   </tr>
