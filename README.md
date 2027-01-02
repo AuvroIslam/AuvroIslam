@@ -15,7 +15,7 @@
 ## About Me
 
 - Founder, [Logarithm Studio](https://www.logarithmstudio.com/)
-- 6x National Hackathon Winner and 4x International Hackathon Winner
+- 7x National Hackathon Winner and 4x International Hackathon Winner
 - Fourth-year Computer Science and Engineering student at **Khulna University of Engineering & Technology (KUET)**
 - Interested in web and mobile development, data science, machine learning, and Unity game development
 - I enjoy creating interactive products and using data-driven ideas to solve real-world problems
@@ -24,21 +24,22 @@
 
 ### National
 
+<div align="center">
 <table>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="260">
       <h2>🏆</h2>
       <strong>Champion</strong><br />
       Build with Gemma Hybrid Hackathon<br />
       <sub>Google for Developers</sub>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="260">
       <h2>🏆</h2>
       <strong>2nd Runners-Up</strong><br />
       Microservices &amp; DevOps Hackathon<br />
       <sub>BUET CSE Fest 2026</sub>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="260">
       <h2>🏆</h2>
       <strong>2nd Runners-Up</strong><br />
       Techathon Nationals &amp; Rover Summit Hackathon<br />
@@ -46,25 +47,36 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="260">
       <h2>🏆</h2>
       <strong>Champion</strong><br />
       July Hackathon 2026<br />
       (Crisis Track)<br />
       <sub>JRA Foundation</sub>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="260">
       <h2>🏆</h2>
       <strong>Champion</strong><br />
       Hypomatrix Hackathon 2026
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="260">
       <h2>🏆</h2>
       <strong>Champion</strong><br />
       KUET FirstByte Datathon 2026
     </td>
   </tr>
 </table>
+<table>
+  <tr>
+    <td align="center" valign="top" width="260">
+      <h2>🏆</h2>
+      <strong>Champion - Digital Technology, Computing &amp; IoT</strong><br />
+      WORTEC 2027 (National Round)<br />
+      <sub>Malaysia Young Scientists Organisation (MYSO)</sub>
+    </td>
+  </tr>
+</table>
+</div>
 
 ### International
 
